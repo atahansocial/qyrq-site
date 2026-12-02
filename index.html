@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QYRQ — Atahan Karaman</title>
+<meta name="description" content="QYRQ (Atahan Karaman) — Audio & visual artist based in Istanbul and Ankara.">
+<link rel="canonical" href="https://qyrq.art/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://qyrq.art/">
+<meta property="og:title" content="QYRQ — Atahan Karaman">
+<meta property="og:description" content="Audio & visual artist based in Istanbul and Ankara.">
+<meta property="og:image" content="https://qyrq.art/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="QYRQ — Atahan Karaman">
+<meta name="twitter:description" content="Audio & visual artist, Istanbul & Ankara.">
+<meta name="twitter:image" content="https://qyrq.art/assets/og-image.png">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FFFFFF;
+  --ink:#000000;
+  --mute:#666666;
+  --soft:#999999;
+  --rule:#E5E5E5;
+  --accent:#FF4500;
+  --mono:"Inter",-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;
+  --sans:"Inter",-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;border-radius:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  font-variant-numeric:tabular-nums;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:var(--sans);
+  font-size:15px;
+  line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-align:left}
+svg use{fill:currentColor}
+::selection{background:var(--accent);color:#000000}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+html[lang=tr] [lang=en],html[lang=en] [lang=tr]{display:none!important}
+
+.shell{display:grid;grid-template-columns:256px minmax(0,1fr);min-height:100svh}
+
+/* left rail */
+.rail{
+  position:sticky;top:0;height:100svh;
+  border-right:1px solid var(--ink);
+  padding:24px;
+  display:flex;flex-direction:column;
+  background:var(--bg);
+}
+.wm-link{display:inline-block;width:74px;color:var(--ink)}
+.wm-link:hover{color:var(--accent)}
+.wm-link svg{display:block;width:100%;height:auto}
+.id-block{
+  margin-top:16px;padding-top:14px;border-top:1px solid var(--rule);
+  font-family:var(--mono);font-size:12px;line-height:1.6;color:var(--mute);
+}
+.id-block b{display:block;color:var(--ink);font-weight:600;margin-bottom:2px}
+.wm-name{width:96px;margin-bottom:8px!important}
+.wm-name svg{display:block;width:100%;height:auto;fill:currentColor}
+.wm-name use{fill:currentColor}
+
+.nav{margin-top:28px;border-top:1px solid var(--ink)}
+.nav a{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:10px 6px;
+  border-bottom:1px solid var(--rule);
+  font-family:var(--mono);font-size:12px;
+  border-left:2px solid transparent;
+}
+.nav a:hover{border-left-color:var(--accent);background:#F8F8F8}
+
+.rail-foot{margin-top:auto;padding-top:18px;border-top:1px solid var(--rule)}
+.mark-wrap{width:40px;color:var(--accent);margin-bottom:16px}
+.mark-wrap svg{display:block;width:100%;height:auto}
+.lang-row{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:11.5px;margin-bottom:10px}
+.lang-row button{color:var(--soft);padding:2px 0;border-bottom:2px solid transparent}
+.lang-row button[aria-pressed=true]{color:var(--ink);font-weight:600;border-bottom-color:var(--accent)}
+.rail-meta{font-family:var(--mono);font-size:11px;color:var(--soft);display:flex;justify-content:space-between}
+
+/* right sheet */
+.sheet{min-width:0;min-height:100svh;display:flex;flex-direction:column}
+
+.bar{
+  position:sticky;top:0;z-index:20;height:44px;
+  background:var(--bg);border-bottom:1px solid var(--ink);
+  padding:0 28px;
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  font-family:var(--mono);font-size:11.5px;
+}
+.bar-tag{font-weight:600;letter-spacing:.04em}
+.clock{color:var(--mute);white-space:nowrap;font-variant-numeric:tabular-nums}
+.clock b{color:var(--accent);font-weight:600;margin-right:6px}
+
+.sec-head{
+  padding:20px 28px 12px;
+  display:flex;justify-content:space-between;align-items:baseline;gap:16px;
+  border-bottom:1px solid var(--ink);
+}
+.sec-head h1,.sec-head h2{font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.06em}
+.sec-head span{font-family:var(--mono);font-size:11.5px;color:var(--mute)}
+
+/* works */
+.works-body{padding:44px 28px 48px}
+.works-empty{font-size:clamp(22px,2.4vw,34px);line-height:1.25;letter-spacing:-.025em;max-width:30ch;font-weight:400}
+.works-sub{margin-top:14px;font-family:var(--mono);font-size:12.5px;color:var(--mute)}
+.inline-link{
+  display:inline-block;margin-top:24px;
+  font-family:var(--mono);font-size:12px;font-weight:500;
+  border-bottom:1px solid var(--ink);padding-bottom:2px;
+}
+.inline-link:hover{color:var(--accent);border-color:var(--accent)}
+
+/* about */
+.about-sec{border-top:1px solid var(--ink)}
+.about-body{padding:36px 28px 44px;max-width:60ch}
+.about-body p{font-size:18px;line-height:1.6;color:var(--ink)}
+.about-body p+p{margin-top:16px;font-size:15.5px;color:var(--mute)}
+
+/* contact */
+.contact-sec{border-top:1px solid var(--ink)}
+.c-row{
+  display:grid;grid-template-columns:220px minmax(0,1fr) 44px;gap:12px;
+  padding:15px 28px;border-bottom:1px solid var(--rule);align-items:center;
+}
+.c-row .c-k{font-family:var(--mono);font-size:11.5px;color:var(--mute)}
+.c-row .c-v{font-family:var(--mono);font-size:13px;font-weight:500}
+.c-row .c-a{font-family:var(--mono);font-size:13px;text-align:right}
+a.c-row:hover{background:var(--accent);color:#000000}
+a.c-row:hover .c-k{color:#000000}
+
+/* colophon */
+.colophon{
+  margin-top:auto;
+  border-top:1px solid var(--ink);
+  padding:14px 28px;
+  display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;
+  font-family:var(--mono);font-size:11px;color:var(--mute);
+}
+.colophon b{color:var(--accent);font-weight:600}
+
+@media (max-width:860px){
+  .shell{grid-template-columns:1fr}
+  .rail{
+    position:relative;height:auto;border-right:0;border-bottom:1px solid var(--ink);
+    padding:16px 18px;gap:14px;
+  }
+  .wm-link{width:52px}
+  .id-block{margin-top:10px;padding-top:10px;display:flex;gap:10px;flex-wrap:wrap;align-items:baseline}
+  .nav{margin-top:0;display:grid;grid-template-columns:repeat(3,1fr);border-left:1px solid var(--rule)}
+  .nav a{padding:8px 10px;border-left:0;border-right:1px solid var(--rule);font-size:11.5px}
+  .rail-foot{margin-top:0;padding-top:10px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .mark-wrap{width:28px;margin-bottom:0}
+  .lang-row{margin-bottom:0}
+  .rail-meta{display:none}
+  .sheet{min-height:auto}
+  .bar,.sec-head,.works-body,.about-body,.c-row,.colophon{padding-inline:18px}
+}
+@media (max-width:600px){
+  .c-row{grid-template-columns:1fr auto}
+  .c-row .c-k{grid-column:1/-1}
+  .clock{display:none}
+}
+</style>
+</head>
+<body>
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <defs>
+    <path id="qyrq-4q" d="M405.88 608.32 L405.88 524.32 L290.52 524.32 Q288.28 524.32 282.96 514.24 Q277.64 504.16 277.64 498.28 Q277.64 492.40 306.76 431.08 Q335.88 369.76 369.76 309.28 Q403.64 248.80 413.72 248.80 Q451.24 258.32 467.48 274.56 Q473.64 280.72 473.64 286.88 L473.64 491.28 L496.04 491.28 L496.04 510.32 L473.64 524.32 L473.64 586.48 Q473.64 601.60 478.68 608.04 Q483.72 614.48 496.04 614.48 L496.04 630.16 Q382.36 680.00 381.80 680.00 L372.84 662.08 Q376.76 662.08 383.48 658.16 Q390.20 654.24 394.68 649.20 Q405.88 635.20 405.88 608.32 Z M406.44 491.28 L406.44 341.20 L330.84 492.40 Q405.88 491.84 406.44 491.28 Z M529.64 598.24 L529.64 300.32 Q529.64 296.40 593.48 272.60 Q657.32 248.80 666.84 248.80 Q676.36 248.80 695.68 271.76 Q715.00 294.72 715.00 313.20 L715.00 627.92 Q715.00 632.40 669.64 650.32 Q704.92 725.36 746.36 725.36 L746.36 741.60 Q696.52 775.20 680.28 775.20 Q657.88 775.20 613.08 671.04 Q587.88 680.00 580.04 680.00 Q564.92 680.00 547.28 655.92 Q529.64 631.84 529.64 598.24 Z M625.40 628.48 Q636.04 628.48 647.24 619.52 L647.24 342.32 Q647.24 300.88 618.68 300.88 Q607.48 300.88 596.84 309.28 L596.84 587.04 Q596.84 628.48 625.40 628.48 Z"/>
+    <path id="qyrq-wm" d="M508.61 330.99 L508.61 155.43 Q508.61 153.12 546.23 139.09 Q583.85 125.06 589.46 125.06 Q595.07 125.06 606.46 138.59 Q617.84 152.12 617.84 163.02 L617.84 348.48 Q617.84 351.12 591.11 361.68 Q611.90 405.90 636.32 405.90 L636.32 415.47 Q606.95 435.27 597.38 435.27 Q584.18 435.27 557.78 373.89 Q542.93 379.17 538.31 379.17 Q529.40 379.17 519.00 364.98 Q508.61 350.79 508.61 330.99 Z M565.04 348.81 Q571.31 348.81 577.91 343.53 L577.91 180.18 Q577.91 155.76 561.08 155.76 Q554.48 155.76 548.21 160.71 L548.21 324.38 Q548.21 348.81 565.04 348.81 Z M635.00 152.12 L635.00 145.20 L669.32 125.06 L682.19 125.06 L720.14 244.20 L725.42 241.89 L725.42 172.92 Q725.42 163.34 722.12 157.90 Q718.82 152.46 715.52 151.47 L711.89 150.81 L711.89 143.55 L743.57 124.74 Q746.21 124.74 754.79 132.16 Q763.37 139.59 763.37 146.19 L763.37 240.57 Q763.37 246.18 726.41 259.38 L726.41 321.42 Q726.41 332.31 728.88 336.43 Q731.36 340.56 739.61 340.56 L739.61 349.80 L672.29 379.17 L667.01 368.61 Q681.20 365.31 684.50 352.77 Q686.81 343.86 686.81 331.31 L686.81 261.69 L653.81 162.69 Q652.16 157.74 648.86 155.26 Q645.56 152.78 642.92 152.45 Q640.28 152.12 635.00 152.12 Z M860.39 157.41 Q854.45 157.41 847.52 162.36 L847.52 269.61 Q856.10 269.61 866.66 264.16 Q877.22 258.72 877.22 252.78 L877.22 181.83 Q877.22 157.41 860.39 157.41 Z M807.92 345.50 L807.92 174.56 Q807.92 154.44 794.39 151.80 L794.39 144.53 L827.72 125.73 Q834.32 128.37 840.92 135.30 Q847.52 142.23 847.52 147.84 Q883.82 125.73 889.10 125.73 Q894.38 125.73 905.77 139.25 Q917.15 152.78 917.15 163.68 L917.15 256.41 Q917.15 259.05 881.18 273.24 Q896.36 324.38 916.82 342.21 Q926.06 349.80 935.63 349.80 L935.63 359.69 Q904.94 379.17 896.69 379.17 Q885.80 379.17 869.13 338.25 Q852.47 297.33 851.15 284.12 L847.52 285.12 L847.52 328.35 Q847.52 340.56 850.16 345.84 Q852.80 351.12 861.05 351.12 L861.05 361.35 L793.40 389.73 L788.12 379.17 Q795.38 379.17 801.98 370.59 Q807.92 362.34 807.92 345.50 Z M963.68 330.99 L963.68 155.43 Q963.68 153.12 1001.30 139.09 Q1038.92 125.06 1044.53 125.06 Q1050.14 125.06 1061.53 138.59 Q1072.91 152.12 1072.91 163.02 L1072.91 348.48 Q1072.91 351.12 1046.18 361.68 Q1066.97 405.90 1091.39 405.90 L1091.39 415.47 Q1062.02 435.27 1052.45 435.27 Q1039.25 435.27 1012.85 373.89 Q998.00 379.17 993.38 379.17 Q984.47 379.17 974.08 364.98 Q963.68 350.79 963.68 330.99 Z M1020.11 348.81 Q1026.38 348.81 1032.98 343.53 L1032.98 180.18 Q1032.98 155.76 1016.15 155.76 Q1009.55 155.76 1003.28 160.71 L1003.28 324.38 Q1003.28 348.81 1020.11 348.81 Z"/>
+  </defs>
+</svg>
+
+<div class="shell">
+  <aside class="rail">
+    <div class="rail-top">
+      <a class="wm-link" href="#works" aria-label="4Q">
+        <svg viewBox="272 244 480 536"><use href="#qyrq-4q"/></svg>
+      </a>
+    </div>
+
+    <div class="id-block">
+      <b class="wm-name" aria-label="QYRQ"><svg viewBox="505 121 591 319" role="img"><use href="#qyrq-wm"/></svg></b>
+      <span>Atahan Karaman</span><br>
+      <span><span lang="en">Audio &amp; Visual</span><span lang="tr">Ses ve Görsel</span></span><br>
+      <span><span lang="en">Istanbul / Ankara</span><span lang="tr">İstanbul / Ankara</span></span>
+    </div>
+
+    <nav class="nav" aria-label="Navigation">
+      <a href="#works"><span lang="en">Works</span><span lang="tr">İşler</span></a>
+      <a href="#about"><span lang="en">About</span><span lang="tr">Hakkında</span></a>
+      <a href="#contact"><span lang="en">Contact</span><span lang="tr">İletişim</span></a>
+    </nav>
+
+    <div class="rail-foot">
+      <div class="lang-row" role="group" aria-label="Language">
+        <button type="button" data-l="en" aria-pressed="true">EN</button>
+        <span style="color:var(--rule)">/</span>
+        <button type="button" data-l="tr" aria-pressed="false">TR</button>
+      </div>
+      <div class="rail-meta">
+        <span>qyrq.art</span>
+        <span>2026</span>
+      </div>
+    </div>
+  </aside>
+
+  <main class="sheet">
+    <div class="bar">
+      <span class="bar-tag">QYRQ.ART</span>
+      <div class="clock"><b>●</b><span id="istClock">IST --:--:--</span></div>
+    </div>
+
+    <section id="works">
+      <div class="sec-head">
+        <h1><span lang="en">WORKS</span><span lang="tr">İŞLER</span></h1>
+        <span>2026</span>
+      </div>
+      <div class="works-body">
+        <p class="works-empty">
+          <span lang="en">No works published yet.<br>First releases coming soon.</span>
+          <span lang="tr">Henüz yayınlanmış bir çalışma yok.<br>İlk yayınlar yakında.</span>
+        </p>
+        <p class="works-sub">
+          <span lang="en">Music, sound design, photography, and live visuals are currently in production.</span>
+          <span lang="tr">Müzik, ses tasarımı, fotoğraf ve canlı görseller yapım aşamasında.</span>
+        </p>
+        <a class="inline-link" href="mailto:atahan@qyrq.art?subject=QYRQ%20Updates"><span lang="en">Get notified →</span><span lang="tr">Haberdar ol →</span></a>
+      </div>
+    </section>
+
+    <section class="about-sec" id="about">
+      <div class="sec-head">
+        <h2><span lang="en">ABOUT</span><span lang="tr">HAKKINDA</span></h2>
+        <span><span lang="en">Istanbul / Ankara</span><span lang="tr">İstanbul / Ankara</span></span>
+      </div>
+      <div class="about-body">
+        <p>
+          <span lang="en">QYRQ (Atahan Karaman) is an audio and visual artist based in Istanbul and Ankara.</span>
+          <span lang="tr">QYRQ (Atahan Karaman), İstanbul ve Ankara merkezli ses ve görsel sanatçısıdır.</span>
+        </p>
+        <p>
+          <span lang="en">Working across electronic music, sound design, photography, and live visuals. Co-founder of Glaze Sound, and an instructor at Bilkent University.</span>
+          <span lang="tr">Elektronik müzik, ses tasarımı, fotoğraf ve canlı görsel performanslar üzerine çalışır. Glaze Sound kurucu ortağıdır ve Bilkent Üniversitesi'nde ders vermektedir.</span>
+        </p>
+        <p>
+          <span lang="en">Holds Master's degrees in Visual Communication Design (Başkent University) and Game Technologies (Gazi University), following a B.Sc. in Electrical Engineering.</span>
+          <span lang="tr">Elektrik Mühendisliği lisansının ardından Başkent Üniversitesi Görsel İletişim Tasarımı ve Gazi Üniversitesi Oyun Teknolojileri yüksek lisans programlarını tamamlamıştır.</span>
+        </p>
+      </div>
+    </section>
+
+    <section class="contact-sec" id="contact">
+      <div class="sec-head">
+        <h2><span lang="en">CONTACT</span><span lang="tr">İLETİŞİM</span></h2>
+        <span>@qyrq</span>
+      </div>
+      <a class="c-row" href="mailto:atahan@qyrq.art">
+        <span class="c-k"><span lang="en">Booking &amp; Press</span><span lang="tr">Booking ve Basın</span></span>
+        <span class="c-v">atahan@qyrq.art</span>
+        <span class="c-a">→</span>
+      </a>
+      <div class="c-row">
+        <span class="c-k"><span lang="en">Links</span><span lang="tr">Bağlantı</span></span>
+        <span class="c-v">@qyrq · qyrq.art</span>
+        <span class="c-a" style="color:var(--soft)">·</span>
+      </div>
+    </section>
+
+    <footer class="colophon">
+      <span>QYRQ · Atahan Karaman</span>
+      <span><b>4Q</b> · 2026</span>
+    </footer>
+  </main>
+</div>
+
+<script>
+(function(){
+const $$=s=>[...document.querySelectorAll(s)];
+const $=s=>document.querySelector(s);
+const store={get(){try{return localStorage.getItem('qyrq.lang')}catch(e){return null}},set(v){try{localStorage.setItem('qyrq.lang',v)}catch(e){}}};
+
+function setLang(l){
+  document.documentElement.lang=l;
+  $$('.lang-row button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.l===l)));
+  store.set(l);
+}
+$$('.lang-row button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
+
+function tick(){
+  try{
+    const s=new Intl.DateTimeFormat('en-GB',{
+      timeZone:'Europe/Istanbul',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false
+    }).format(new Date());
+    $('#istClock').textContent='IST '+s;
+  }catch(e){
+    $('#istClock').textContent='IST --:--:--';
+  }
+}
+tick();
+setInterval(tick,1000);
+
+const saved=store.get();
+setLang(saved||((navigator.language||'').toLowerCase().startsWith('tr')?'tr':'en'));
+})();
+</script>
+</body>
+</html>
